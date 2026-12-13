@@ -79,6 +79,7 @@ Trying to provide more food to my snake.
 
 - 📜 **Python 3** — completed
 - 📜 **SQL** — completed
+- 📊 **Power BI (DAX, Power Query & Star Schema Modeling)** — completed & built an end-to-end [Blinkit Analytics Dashboard](https://github.com/PranshuAryan/blinkit-sales-operations-powerbi)
 - 💻 **Actively solving problems on LeetCode** — see my synced solutions repo below
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:2563EB&height=3&width=100%" />
